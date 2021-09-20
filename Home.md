@@ -12,19 +12,19 @@ Installatie :
 
 5. In de file schrijf het volgende : 
 
-KEY = Je bitvavo API key <br>
+KEY = Je bitvavo API key              <br>
 SECRET = Je bitvavo secret
 
 6. Initialiseer de applicatie met de volgende command vanuit de project directory : 
 
-NPM init
+npm i of npm install
 
-7. Na NPM init zijn alle dependecies geinstalleerd en kan het programma gestart worden vanuit de project dirextory met : 
+7. Na NPM init zijn alle dependecies geinstalleerd en kan het programma gestart worden vanuit de project directory met : 
 
 node index.js
 
-8. De Front end is beschikbaar op poort 3000 van het IP van de machine die de apllicatie draait.
+8. De Front end is beschikbaar op poort 3000 van het IP van de machine die de applicatie draait.
 
 BV 192.168.1.1:3000
 
-Issues graag raporteren op Github onder issues... Dan kan ik het verder verbeteren.
+Issues graag rapporteren op Github onder issues... Dan kan ik het verder verbeteren.
