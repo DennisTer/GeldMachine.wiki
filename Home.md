@@ -19,7 +19,7 @@ SECRET = Je bitvavo secret
 
 npm i of npm install
 
-7. Na NPM init zijn alle dependecies geinstalleerd en kan het programma gestart worden vanuit de project directory met : 
+7. Na NPM install zijn alle dependecies geinstalleerd en kan het programma gestart worden vanuit de project directory met : 
 
 node index.js
 
