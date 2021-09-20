@@ -23,8 +23,8 @@ npm i of npm install
 
 node index.js
 
-8. De Front end is beschikbaar op poort 3000 van het IP van de machine die de applicatie draait.
+8. De Front end is beschikbaar op poort 3010 van het IP van de machine die de applicatie draait.
 
-BV 192.168.1.1:3000
+BV 192.168.1.1:3010
 
 Issues graag rapporteren op Github onder issues... Dan kan ik het verder verbeteren.
