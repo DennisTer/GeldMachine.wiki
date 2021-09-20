@@ -4,7 +4,7 @@ Installatie :
 
 1. Installeer Node js (Latest Stable Version)
 
-2. Installeer NPM (Node package manager) indien dit niet mee.komt met de installatie vam Node JS
+2. Installeer NPM (Node package manager) indien dit niet mee komt met de installatie van Node JS
 
 3. Clone de repository (master)
 
