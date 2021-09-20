@@ -12,7 +12,7 @@ Installatie :
 
 5. In de file schrijf het volgende : 
 
-KEY = <Je bitvavo API key>
+KEY = <Je bitvavo API key> <br>
 SECRET = <Je bitvavo secret>
 
 6. Initialiseer de applicatie met de volgende command vanuit de project directory : 
